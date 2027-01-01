@@ -1,0 +1,124 @@
+{
+  "status": "completed",
+  "statistics": {
+    "duplicates": 1,
+    "missing": 0,
+    "extracted": 37,
+    "records": 36,
+    "pages": 3,
+    "failed_pages": 0,
+    "comparisons": 12
+  },
+  "comparisons": [
+    {
+      "name": "Arc Monitor Stand",
+      "currency": "USD",
+      "lowest": "71.00",
+      "highest": "75.00",
+      "best_source": "Northstar",
+      "sources": 3
+    },
+    {
+      "name": "Atlas Desk Lamp",
+      "currency": "USD",
+      "lowest": "18.00",
+      "highest": "20.00",
+      "best_source": "Northstar",
+      "sources": 3
+    },
+    {
+      "name": "Canvas Weekender",
+      "currency": "USD",
+      "lowest": "23.00",
+      "highest": "27.00",
+      "best_source": "Northstar",
+      "sources": 3
+    },
+    {
+      "name": "Cove Travel Pouch",
+      "currency": "USD",
+      "lowest": "76.00",
+      "highest": "82.00",
+      "best_source": "Northstar",
+      "sources": 3
+    },
+    {
+      "name": "Field Backpack",
+      "currency": "USD",
+      "lowest": "47.00",
+      "highest": "51.00",
+      "best_source": "Northstar",
+      "sources": 3
+    },
+    {
+      "name": "Forma Desk Clock",
+      "currency": "USD",
+      "lowest": "52.00",
+      "highest": "58.00",
+      "best_source": "Northstar",
+      "sources": 3
+    },
+    {
+      "name": "Harbor Mug",
+      "currency": "USD",
+      "lowest": "42.00",
+      "highest": "44.00",
+      "best_source": "Northstar",
+      "sources": 3
+    },
+    {
+      "name": "Lumen Task Light",
+      "currency": "USD",
+      "lowest": "66.00",
+      "highest": "68.00",
+      "best_source": "Northstar",
+      "sources": 3
+    },
+    {
+      "name": "Nova Cable Kit",
+      "currency": "USD",
+      "lowest": "81.00",
+      "highest": "89.00",
+      "best_source": "Northstar",
+      "sources": 3
+    },
+    {
+      "name": "Orbit Wireless Mouse",
+      "currency": "USD",
+      "lowest": "28.00",
+      "highest": "34.00",
+      "best_source": "Northstar",
+      "sources": 3
+    },
+    {
+      "name": "Slate Bottle",
+      "currency": "USD",
+      "lowest": "57.00",
+      "highest": "65.00",
+      "best_source": "Northstar",
+      "sources": 3
+    },
+    {
+      "name": "Studio Notebook",
+      "currency": "USD",
+      "lowest": "33.00",
+      "highest": "41.00",
+      "best_source": "Northstar",
+      "sources": 3
+    }
+  ],
+  "logs": [
+    {
+      "level": "ok",
+      "message": "Cobalt: 12 matching records"
+    },
+    {
+      "level": "ok",
+      "message": "Meridian: 13 matching records"
+    },
+    {
+      "level": "ok",
+      "message": "Northstar: 12 matching records"
+    }
+  ]
+}

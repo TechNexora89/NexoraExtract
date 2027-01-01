@@ -1,0 +1,362 @@
+[
+  {
+    "name": "Atlas Desk Lamp",
+    "price": "USD 20.00",
+    "availability": "In stock",
+    "url": "https://example.com/Cobalt/product/1",
+    "source": "Cobalt",
+    "price_value": "20.00",
+    "currency": "USD",
+    "captured_at": "2027-01-01T13:56:53+00:00"
+  },
+  {
+    "name": "Canvas Weekender",
+    "price": "USD 27.00",
+    "availability": "In stock",
+    "url": "https://example.com/Cobalt/product/2",
+    "source": "Cobalt",
+    "price_value": "27.00",
+    "currency": "USD",
+    "captured_at": "2027-01-01T13:56:53+00:00"
+  },
+  {
+    "name": "Orbit Wireless Mouse",
+    "price": "USD 34.00",
+    "availability": "In stock",
+    "url": "https://example.com/Cobalt/product/3",
+    "source": "Cobalt",
+    "price_value": "34.00",
+    "currency": "USD",
+    "captured_at": "2027-01-01T13:56:53+00:00"
+  },
+  {
+    "name": "Studio Notebook",
+    "price": "USD 41.00",
+    "availability": "In stock",
+    "url": "https://example.com/Cobalt/product/4",
+    "source": "Cobalt",
+    "price_value": "41.00",
+    "currency": "USD",
+    "captured_at": "2027-01-01T13:56:53+00:00"
+  },
+  {
+    "name": "Harbor Mug",
+    "price": "USD 44.00",
+    "availability": "In stock",
+    "url": "https://example.com/Cobalt/product/5",
+    "source": "Cobalt",
+    "price_value": "44.00",
+    "currency": "USD",
+    "captured_at": "2027-01-01T13:56:53+00:00"
+  },
+  {
+    "name": "Field Backpack",
+    "price": "USD 51.00",
+    "availability": "In stock",
+    "url": "https://example.com/Cobalt/product/6",
+    "source": "Cobalt",
+    "price_value": "51.00",
+    "currency": "USD",
+    "captured_at": "2027-01-01T13:56:53+00:00"
+  },
+  {
+    "name": "Forma Desk Clock",
+    "price": "USD 58.00",
+    "availability": "In stock",
+    "url": "https://example.com/Cobalt/product/7",
+    "source": "Cobalt",
+    "price_value": "58.00",
+    "currency": "USD",
+    "captured_at": "2027-01-01T13:56:53+00:00"
+  },
+  {
+    "name": "Slate Bottle",
+    "price": "USD 65.00",
+    "availability": "In stock",
+    "url": "https://example.com/Cobalt/product/8",
+    "source": "Cobalt",
+    "price_value": "65.00",
+    "currency": "USD",
+    "captured_at": "2027-01-01T13:56:53+00:00"
+  },
+  {
+    "name": "Lumen Task Light",
+    "price": "USD 68.00",
+    "availability": "In stock",
+    "url": "https://example.com/Cobalt/product/9",
+    "source": "Cobalt",
+    "price_value": "68.00",
+    "currency": "USD",
+    "captured_at": "2027-01-01T13:56:53+00:00"
+  },
+  {
+    "name": "Arc Monitor Stand",
+    "price": "USD 75.00",
+    "availability": "Out of stock",
+    "url": "https://example.com/Cobalt/product/10",
+    "source": "Cobalt",
+    "price_value": "75.00",
+    "currency": "USD",
+    "captured_at": "2027-01-01T13:56:53+00:00"
+  },
+  {
+    "name": "Cove Travel Pouch",
+    "price": "USD 82.00",
+    "availability": "In stock",
+    "url": "https://example.com/Cobalt/product/11",
+    "source": "Cobalt",
+    "price_value": "82.00",
+    "currency": "USD",
+    "captured_at": "2027-01-01T13:56:53+00:00"
+  },
+  {
+    "name": "Nova Cable Kit",
+    "price": "USD 89.00",
+    "availability": "In stock",
+    "url": "https://example.com/Cobalt/product/12",
+    "source": "Cobalt",
+    "price_value": "89.00",
+    "currency": "USD",
+    "captured_at": "2027-01-01T13:56:53+00:00"
+  },
+  {
+    "name": "Atlas Desk Lamp",
+    "price": "USD 19.00",
+    "availability": "In stock",
+    "url": "https://example.com/Meridian/product/1",
+    "source": "Meridian",
+    "price_value": "19.00",
+    "currency": "USD",
+    "captured_at": "2027-01-01T13:56:53+00:00"
+  },
+  {
+    "name": "Canvas Weekender",
+    "price": "USD 25.00",
+    "availability": "In stock",
+    "url": "https://example.com/Meridian/product/2",
+    "source": "Meridian",
+    "price_value": "25.00",
+    "currency": "USD",
+    "captured_at": "2027-01-01T13:56:53+00:00"
+  },
+  {
+    "name": "Orbit Wireless Mouse",
+    "price": "USD 31.00",
+    "availability": "In stock",
+    "url": "https://example.com/Meridian/product/3",
+    "source": "Meridian",
+    "price_value": "31.00",
+    "currency": "USD",
+    "captured_at": "2027-01-01T13:56:53+00:00"
+  },
+  {
+    "name": "Studio Notebook",
+    "price": "USD 37.00",
+    "availability": "In stock",
+    "url": "https://example.com/Meridian/product/4",
+    "source": "Meridian",
+    "price_value": "37.00",
+    "currency": "USD",
+    "captured_at": "2027-01-01T13:56:53+00:00"
+  },
+  {
+    "name": "Harbor Mug",
+    "price": "USD 43.00",
+    "availability": "In stock",
+    "url": "https://example.com/Meridian/product/5",
+    "source": "Meridian",
+    "price_value": "43.00",
+    "currency": "USD",
+    "captured_at": "2027-01-01T13:56:53+00:00"
+  },
+  {
+    "name": "Field Backpack",
+    "price": "USD 49.00",
+    "availability": "In stock",
+    "url": "https://example.com/Meridian/product/6",
+    "source": "Meridian",
+    "price_value": "49.00",
+    "currency": "USD",
+    "captured_at": "2027-01-01T13:56:53+00:00"
+  },
+  {
+    "name": "Forma Desk Clock",
+    "price": "USD 55.00",
+    "availability": "In stock",
+    "url": "https://example.com/Meridian/product/7",
+    "source": "Meridian",
+    "price_value": "55.00",
+    "currency": "USD",
+    "captured_at": "2027-01-01T13:56:53+00:00"
+  },
+  {
+    "name": "Slate Bottle",
+    "price": "USD 61.00",
+    "availability": "In stock",
+    "url": "https://example.com/Meridian/product/8",
+    "source": "Meridian",
+    "price_value": "61.00",
+    "currency": "USD",
+    "captured_at": "2027-01-01T13:56:53+00:00"
+  },
+  {
+    "name": "Lumen Task Light",
+    "price": "USD 67.00",
+    "availability": "In stock",
+    "url": "https://example.com/Meridian/product/9",
+    "source": "Meridian",
+    "price_value": "67.00",
+    "currency": "USD",
+    "captured_at": "2027-01-01T13:56:53+00:00"
+  },
+  {
+    "name": "Arc Monitor Stand",
+    "price": "USD 73.00",
+    "availability": "In stock",
+    "url": "https://example.com/Meridian/product/10",
+    "source": "Meridian",
+    "price_value": "73.00",
+    "currency": "USD",
+    "captured_at": "2027-01-01T13:56:53+00:00"
+  },
+  {
+    "name": "Cove Travel Pouch",
+    "price": "USD 79.00",
+    "availability": "Out of stock",
+    "url": "https://example.com/Meridian/product/11",
+    "source": "Meridian",
+    "price_value": "79.00",
+    "currency": "USD",
+    "captured_at": "2027-01-01T13:56:53+00:00"
+  },
+  {
+    "name": "Nova Cable Kit",
+    "price": "USD 85.00",
+    "availability": "In stock",
+    "url": "https://example.com/Meridian/product/12",
+    "source": "Meridian",
+    "price_value": "85.00",
+    "currency": "USD",
+    "captured_at": "2027-01-01T13:56:53+00:00"
+  },
+  {
+    "name": "Atlas Desk Lamp",
+    "price": "USD 18.00",
+    "availability": "Out of stock",
+    "url": "https://example.com/Northstar/product/1",
+    "source": "Northstar",
+    "price_value": "18.00",
+    "currency": "USD",
+    "captured_at": "2027-01-01T13:56:53+00:00"
+  },
+  {
+    "name": "Canvas Weekender",
+    "price": "USD 23.00",
+    "availability": "In stock",
+    "url": "https://example.com/Northstar/product/2",
+    "source": "Northstar",
+    "price_value": "23.00",
+    "currency": "USD",
+    "captured_at": "2027-01-01T13:56:53+00:00"
+  },
+  {
+    "name": "Orbit Wireless Mouse",
+    "price": "USD 28.00",
+    "availability": "In stock",
+    "url": "https://example.com/Northstar/product/3",
+    "source": "Northstar",
+    "price_value": "28.00",
+    "currency": "USD",
+    "captured_at": "2027-01-01T13:56:53+00:00"
+  },
+  {
+    "name": "Studio Notebook",
+    "price": "USD 33.00",
+    "availability": "In stock",
+    "url": "https://example.com/Northstar/product/4",
+    "source": "Northstar",
+    "price_value": "33.00",
+    "currency": "USD",
+    "captured_at": "2027-01-01T13:56:53+00:00"
+  },
+  {
+    "name": "Harbor Mug",
+    "price": "USD 42.00",
+    "availability": "In stock",
+    "url": "https://example.com/Northstar/product/5",
+    "source": "Northstar",
+    "price_value": "42.00",
+    "currency": "USD",
+    "captured_at": "2027-01-01T13:56:53+00:00"
+  },
+  {
+    "name": "Field Backpack",
+    "price": "USD 47.00",
+    "availability": "In stock",
+    "url": "https://example.com/Northstar/product/6",
+    "source": "Northstar",
+    "price_value": "47.00",
+    "currency": "USD",
+    "captured_at": "2027-01-01T13:56:53+00:00"
+  },
+  {
+    "name": "Forma Desk Clock",
+    "price": "USD 52.00",
+    "availability": "In stock",
+    "url": "https://example.com/Northstar/product/7",
+    "source": "Northstar",
+    "price_value": "52.00",
+    "currency": "USD",
+    "captured_at": "2027-01-01T13:56:53+00:00"
+  },
+  {
+    "name": "Slate Bottle",
+    "price": "USD 57.00",
+    "availability": "In stock",
+    "url": "https://example.com/Northstar/product/8",
+    "source": "Northstar",
+    "price_value": "57.00",
+    "currency": "USD",
+    "captured_at": "2027-01-01T13:56:53+00:00"
+  },
+  {
+    "name": "Lumen Task Light",
+    "price": "USD 66.00",
+    "availability": "In stock",
+    "url": "https://example.com/Northstar/product/9",
+    "source": "Northstar",
+    "price_value": "66.00",
+    "currency": "USD",
+    "captured_at": "2027-01-01T13:56:53+00:00"
+  },
+  {
+    "name": "Arc Monitor Stand",
+    "price": "USD 71.00",
+    "availability": "In stock",
+    "url": "https://example.com/Northstar/product/10",
+    "source": "Northstar",
+    "price_value": "71.00",
+    "currency": "USD",
+    "captured_at": "2027-01-01T13:56:53+00:00"
+  },
+  {
+    "name": "Cove Travel Pouch",
+    "price": "USD 76.00",
+    "availability": "In stock",
+    "url": "https://example.com/Northstar/product/11",
+    "source": "Northstar",
+    "price_value": "76.00",
+    "currency": "USD",
+    "captured_at": "2027-01-01T13:56:53+00:00"
+  },
+  {
+    "name": "Nova Cable Kit",
+    "price": "USD 81.00",
+    "availability": "Out of stock",
+    "url": "https://example.com/Northstar/product/12",
+    "source": "Northstar",
+    "price_value": "81.00",
+    "currency": "USD",
+    "captured_at": "2027-01-01T13:56:53+00:00"
+  }
+]

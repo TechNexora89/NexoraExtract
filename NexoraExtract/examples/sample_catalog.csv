@@ -1,0 +1,37 @@
+﻿name,price,price_value,currency,availability,source,url,captured_at
+Atlas Desk Lamp,USD 20.00,20.00,USD,In stock,Cobalt,https://example.com/Cobalt/product/1,2027-01-01T13:56:53+00:00
+Canvas Weekender,USD 27.00,27.00,USD,In stock,Cobalt,https://example.com/Cobalt/product/2,2027-01-01T13:56:53+00:00
+Orbit Wireless Mouse,USD 34.00,34.00,USD,In stock,Cobalt,https://example.com/Cobalt/product/3,2027-01-01T13:56:53+00:00
+Studio Notebook,USD 41.00,41.00,USD,In stock,Cobalt,https://example.com/Cobalt/product/4,2027-01-01T13:56:53+00:00
+Harbor Mug,USD 44.00,44.00,USD,In stock,Cobalt,https://example.com/Cobalt/product/5,2027-01-01T13:56:53+00:00
+Field Backpack,USD 51.00,51.00,USD,In stock,Cobalt,https://example.com/Cobalt/product/6,2027-01-01T13:56:53+00:00
+Forma Desk Clock,USD 58.00,58.00,USD,In stock,Cobalt,https://example.com/Cobalt/product/7,2027-01-01T13:56:53+00:00
+Slate Bottle,USD 65.00,65.00,USD,In stock,Cobalt,https://example.com/Cobalt/product/8,2027-01-01T13:56:53+00:00
+Lumen Task Light,USD 68.00,68.00,USD,In stock,Cobalt,https://example.com/Cobalt/product/9,2027-01-01T13:56:53+00:00
+Arc Monitor Stand,USD 75.00,75.00,USD,Out of stock,Cobalt,https://example.com/Cobalt/product/10,2027-01-01T13:56:53+00:00
+Cove Travel Pouch,USD 82.00,82.00,USD,In stock,Cobalt,https://example.com/Cobalt/product/11,2027-01-01T13:56:53+00:00
+Nova Cable Kit,USD 89.00,89.00,USD,In stock,Cobalt,https://example.com/Cobalt/product/12,2027-01-01T13:56:53+00:00
+Atlas Desk Lamp,USD 19.00,19.00,USD,In stock,Meridian,https://example.com/Meridian/product/1,2027-01-01T13:56:53+00:00
+Canvas Weekender,USD 25.00,25.00,USD,In stock,Meridian,https://example.com/Meridian/product/2,2027-01-01T13:56:53+00:00
+Orbit Wireless Mouse,USD 31.00,31.00,USD,In stock,Meridian,https://example.com/Meridian/product/3,2027-01-01T13:56:53+00:00
+Studio Notebook,USD 37.00,37.00,USD,In stock,Meridian,https://example.com/Meridian/product/4,2027-01-01T13:56:53+00:00
+Harbor Mug,USD 43.00,43.00,USD,In stock,Meridian,https://example.com/Meridian/product/5,2027-01-01T13:56:53+00:00
+Field Backpack,USD 49.00,49.00,USD,In stock,Meridian,https://example.com/Meridian/product/6,2027-01-01T13:56:53+00:00
+Forma Desk Clock,USD 55.00,55.00,USD,In stock,Meridian,https://example.com/Meridian/product/7,2027-01-01T13:56:53+00:00
+Slate Bottle,USD 61.00,61.00,USD,In stock,Meridian,https://example.com/Meridian/product/8,2027-01-01T13:56:53+00:00
+Lumen Task Light,USD 67.00,67.00,USD,In stock,Meridian,https://example.com/Meridian/product/9,2027-01-01T13:56:53+00:00
+Arc Monitor Stand,USD 73.00,73.00,USD,In stock,Meridian,https://example.com/Meridian/product/10,2027-01-01T13:56:53+00:00
+Cove Travel Pouch,USD 79.00,79.00,USD,Out of stock,Meridian,https://example.com/Meridian/product/11,2027-01-01T13:56:53+00:00
+Nova Cable Kit,USD 85.00,85.00,USD,In stock,Meridian,https://example.com/Meridian/product/12,2027-01-01T13:56:53+00:00
+Atlas Desk Lamp,USD 18.00,18.00,USD,Out of stock,Northstar,https://example.com/Northstar/product/1,2027-01-01T13:56:53+00:00
+Canvas Weekender,USD 23.00,23.00,USD,In stock,Northstar,https://example.com/Northstar/product/2,2027-01-01T13:56:53+00:00
+Orbit Wireless Mouse,USD 28.00,28.00,USD,In stock,Northstar,https://example.com/Northstar/product/3,2027-01-01T13:56:53+00:00
+Studio Notebook,USD 33.00,33.00,USD,In stock,Northstar,https://example.com/Northstar/product/4,2027-01-01T13:56:53+00:00
+Harbor Mug,USD 42.00,42.00,USD,In stock,Northstar,https://example.com/Northstar/product/5,2027-01-01T13:56:53+00:00
+Field Backpack,USD 47.00,47.00,USD,In stock,Northstar,https://example.com/Northstar/product/6,2027-01-01T13:56:53+00:00
+Forma Desk Clock,USD 52.00,52.00,USD,In stock,Northstar,https://example.com/Northstar/product/7,2027-01-01T13:56:53+00:00
+Slate Bottle,USD 57.00,57.00,USD,In stock,Northstar,https://example.com/Northstar/product/8,2027-01-01T13:56:53+00:00
+Lumen Task Light,USD 66.00,66.00,USD,In stock,Northstar,https://example.com/Northstar/product/9,2027-01-01T13:56:53+00:00
+Arc Monitor Stand,USD 71.00,71.00,USD,In stock,Northstar,https://example.com/Northstar/product/10,2027-01-01T13:56:53+00:00
+Cove Travel Pouch,USD 76.00,76.00,USD,In stock,Northstar,https://example.com/Northstar/product/11,2027-01-01T13:56:53+00:00
+Nova Cable Kit,USD 81.00,81.00,USD,Out of stock,Northstar,https://example.com/Northstar/product/12,2027-01-01T13:56:53+00:00
